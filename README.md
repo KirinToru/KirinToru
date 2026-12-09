@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/maksym-domilovskyi-8b49b0344/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/maksym-domilovskyi/">LinkedIn</a>
   &nbsp;|&nbsp;
   <a href="mailto:maxdom2604@gmail.com">maxdom2604@gmail.com</a>
   &nbsp;|&nbsp;
