@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment
+.env
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+.cursor/
+.antigravity/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
