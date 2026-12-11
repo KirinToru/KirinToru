@@ -25,7 +25,7 @@
   <g id="profile_info">
     <text x="380" y="44" class="mono" xml:space="preserve"><tspan class="header">maksym@kirintoru</tspan><tspan class="cc"> -----------------------------------------</tspan></text>
     <text x="380" y="68" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="value"> Windows 11, Linux</tspan></text>
-    <text x="380" y="88" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="value" id="age_data"> 20 years, 7 months, 13 days</tspan></text>
+    <text x="380" y="88" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="value" id="age_data"> 20 years, 7 months, 15 days</tspan></text>
     <text x="380" y="108" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="value"> CUT (B.Eng. Computer Science '27)</tspan></text>
     <text x="380" y="128" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="value"> Systems, Real-Time Simulation &amp; Graphics</tspan></text>
     <text x="380" y="148" class="mono" xml:space="preserve"><tspan class="cc">. </tspan><tspan class="key">Toolchain</tspan>:<tspan class="value"> CMake, Cargo, Docker, GitHub Actions</tspan></text>
